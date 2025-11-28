@@ -1,0 +1,39 @@
+<div class="container fade-in">
+
+  <h1 class="title-form">Estufa</h1>
+
+  <button class="btn mb-20" (click)="nuevaEstufa()">Agregar estufa</button>
+
+  <h2 class="section-title">Lista de Estufas</h2>
+
+  <div class="table-box">
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Descripción</th>
+          <th>Marca</th>
+          <th>Modelo</th>
+          <th>Potencia</th>
+          <th>Tipo</th>
+          <th>Cocina</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let e of estufas">
+          <td>{{ e.id }}</td>
+          <td>{{ e.descripcion }}</td>
+          <td>{{ e.marca }}</td>
+          <td>{{ e.modelo }}</td>
+          <td>{{ e.potencia }}</td>
+          <td>{{ e.tipo }}</td>
+          <td>{{ e.cocina?.nombre }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</div>
+
+

@@ -1,0 +1,35 @@
+<div class="container fade-in">
+
+  <h1 class="title-form">Nueva Estufa</h1>
+
+  <div class="form-box">
+
+    <label>Descripción:</label>
+    <input type="text" [(ngModel)]="estufa.descripcion" placeholder="Ej. 4 hornillas, encendido eléctrico">
+
+    <label>Marca:</label>
+    <input type="text" [(ngModel)]="estufa.marca" placeholder="Ej. Samsung">
+
+    <label>Modelo:</label>
+    <input type="text" [(ngModel)]="estufa.modelo" placeholder="Ej. NE63">
+
+    <label>Potencia:</label>
+    <input type="number" [(ngModel)]="estufa.potencia" placeholder="Ej. 3500">
+
+    <label>Tipo:</label>
+    <input type="text" [(ngModel)]="estufa.tipo" placeholder="Ej. gas / eléctrica / mixta">
+
+    <label>Cocina:</label>
+    <select [(ngModel)]="estufa.cocina">
+      <option value="">-- Seleccione una cocina --</option>
+      <option *ngFor="let c of cocinas" [ngValue]="c">{{ c.nombre }}</option>
+    </select>
+
+    <div class="form-buttons">
+      <button class="btn" (click)="guardar()">Guardar</button>
+      <button class="btn btn-delete" (click)="volver()">Volver</button>
+    </div>
+
+  </div>
+
+</div>

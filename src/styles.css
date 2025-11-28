@@ -1,1 +1,298 @@
-/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #f4f4f4;
+  color: #111;
+  font-family: 'Poppins', sans-serif;
+}
+
+h1, h2, h3 {
+  font-weight: 700;
+  color: #111;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 40px auto;
+}
+
+.btn {
+  padding: 8px 18px;
+  background: #e50914;
+  border: none;
+  color: #fff;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.btn:hover {
+  background: #b20710;
+}
+
+.table-box {
+  background: #fff;
+  border-radius: 6px;
+  padding: 20px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+  margin-top: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th {
+  background: #111;
+  color: #fff;
+  padding: 12px;
+  text-align: left;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+
+td {
+  padding: 10px;
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+}
+
+tr:hover td {
+  background: #fafafa;
+}
+
+.btn-mini {
+  padding: 5px 12px;
+  font-size: 12px;
+}
+
+.btn-edit {
+  background: #0078ff;
+}
+
+.btn-edit:hover {
+  background: #005fcc;
+}
+
+.btn-delete {
+  background: #d10000;
+}
+
+.btn-delete:hover {
+  background: #a00000;
+}
+
+.header {
+  background: #111;
+  padding: 20px 0;
+  color: #fff;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.header h1 {
+  font-size: 32px;
+  margin: 0;
+}
+
+
+.title-form {
+  margin-top: 20px;
+  font-size: 28px;
+  font-weight: 700;
+  color: #111;
+  text-align: center;
+}
+
+.form-box {
+  background: #fff;
+  padding: 35px;
+  margin: 30px auto;
+  max-width: 550px;
+  border-radius: 10px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.15);
+  border-top: 6px solid #e50914;
+}
+
+.form-box label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.form-box input {
+  width: 100%;
+  padding: 12px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  transition: 0.2s;
+}
+
+.form-box input:focus {
+  border-color: #e50914;
+  box-shadow: 0 0 10px rgba(229, 9, 20, 0.3);
+  outline: none;
+}
+
+.form-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 40px auto;
+}
+
+.fade-in {
+  animation: fadein 0.6s ease forwards;
+}
+
+@keyframes fadein {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.main-header {
+  width: 100%;
+  background: #111;
+  padding: 15px 40px;
+  display: flex;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+/* LOGO A LA IZQUIERDA */
+.main-header .logo {
+  font-size: 22px;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 1px;
+  margin-right: auto;
+}
+
+/* MENÚ CENTRADO ABSOLUTAMENTE */
+.nav {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 40px;
+}
+
+.nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.nav a:hover {
+  color: #e50914;
+}
+
+
+
+
+.section-title {
+  margin-top: 30px;
+  font-size: 22px;
+  font-weight: 700;
+  color: #111;
+}
+
+.mb-20 {
+  margin-bottom: 20px;
+}
+
+/* Estilo especial para filas de tabla de estufas */
+tbody tr td {
+  padding: 12px 10px;
+}
+
+/* Hover elegante */
+tbody tr:hover {
+  transform: scale(1.008);
+  background: #fafafa;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+/* Ultima columna más destacada */
+td:last-child {
+  font-weight: 600;
+  color: #333;
+}
+
+
+/* ---------- FORM NUEVA ESTUFA ---------- */
+
+select {
+  width: 100%;
+  padding: 12px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  background: #fff;
+  transition: 0.2s;
+}
+
+select:focus {
+  border-color: #e50914;
+  box-shadow: 0 0 10px rgba(229, 9, 20, 0.3);
+  outline: none;
+}
+
+.form-box {
+  background: #fff;
+  padding: 35px;
+  margin: 30px auto;
+  max-width: 550px;
+  border-radius: 10px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.15);
+  border-top: 6px solid #e50914;
+}
+
+.form-box label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.form-box input {
+  width: 100%;
+  padding: 12px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  transition: 0.2s;
+}
+
+.form-box input:focus {
+  border-color: #e50914;
+  outline: none;
+  box-shadow: 0 0 10px rgba(229, 9, 20, 0.3);
+}
+
+.form-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
