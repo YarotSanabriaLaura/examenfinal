@@ -8,7 +8,7 @@ import { Estufa } from '../models/estufa';
 })
 export class EstufaService {
 
-  private apiUrl = 'http://localhost:8080/api/estufas';
+  private apiUrl = 'https://backend-examen-9dp5.onrender.com/api/estufas';
 
   constructor(private http: HttpClient) {}
 

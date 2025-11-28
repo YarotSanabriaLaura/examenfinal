@@ -8,7 +8,7 @@ import { Cocina } from '../models/cocina';
 })
 export class CocinaService {
 
-  private apiUrl = 'http://localhost:8080/api/cocinas';
+  private apiUrl = 'https://backend-examen-9dp5.onrender.com/api/cocinas';
 
   constructor(private http: HttpClient) {}
 
